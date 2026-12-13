@@ -1,3 +1,5 @@
+**Türkçe** | [English](README.en.md)
+
 # YanEkran
 
 Oyun oynarken telefonunu (Android, iPhone deneysel) bilgisayarın yanına dik: **YanEkran** onu ikinci bir ekrana çevirir.
